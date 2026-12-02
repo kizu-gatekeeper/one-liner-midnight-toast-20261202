@@ -14,7 +14,7 @@ RECIPE = (
     "Midnight Whipped Honey-Chilli Peanut Butter Toast: toast one thick "
     "slice of sourdough dark and shattering. While it crisps, whip 2 tbsp "
     "peanut butter with 1 tsp honey and a pinch of chilli flakes until "
-    "pale and cloud-soft. Pile it onto the hot toast in swoops, drizzle "
+    "pale and cloud-soft. Pile it high onto the hot toast in swoops, drizzle "
     "over one more thread of honey, and finish with flaky salt and a "
     "final whisper of chilli. Eat it standing at the counter: crackle, "
     "cream, warmth, sweet \u2014 in that order."
